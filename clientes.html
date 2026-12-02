@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Clientes y marcas aliadas de Fosfeno Marketing">
+        <title>Clientes | Fosfeno Marketing</title>
+
+        <link rel="stylesheet" href="css/estilos.css">
+
+    </head>
+
+    <body data-page="extra">
+        <div class="contenedorMenu">
+            <header>
+                <nav class="navegacion">
+                    <a href="index.html"><img class="imagenMenu1" src="imagenes/Logo1.png" alt="Fosfeno"></a>
+                    <ul class="listanavegar" id="menuPrincipal">
+                        <li class="nav-enlace-inicio"><a href="index.html">INICIO</a></li>
+
+                        <li class="nav-grupo">
+                            <button type="button" class="nav-desplegable" aria-expanded="false" aria-controls="submenuAgencia">AGENCIA <span class="flecha-menu" aria-hidden="true">▾</span></button>
+                            <ul class="submenu" id="submenuAgencia">
+                                <li><a href="nosotros.html">Nosotros</a></li>
+                                <li><a href="equipo.html">Equipo</a></li>
+                                <li><a href="testimonios.html">Testimonios</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-grupo">
+                            <button type="button" class="nav-desplegable" aria-expanded="false" aria-controls="submenuServicios">SERVICIOS <span class="flecha-menu" aria-hidden="true">▾</span></button>
+                            <ul class="submenu" id="submenuServicios">
+                                <li><a href="servicio.html">Servicios</a></li>
+                                <li><a href="planes.html">Planes</a></li>
+                                <li><a href="portafolio.html">Portafolio</a></li>
+                                <li><a href="clientes.html">Clientes</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-grupo">
+                            <button type="button" class="nav-desplegable" aria-expanded="false" aria-controls="submenuRecursos">RECURSOS <span class="flecha-menu" aria-hidden="true">▾</span></button>
+                            <ul class="submenu" id="submenuRecursos">
+                                <li><a href="blog.html">Blog</a></li>
+                                <li><a href="recomendaciones.html">Tips y recomendaciones</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-grupo">
+                            <button type="button" class="nav-desplegable" aria-expanded="false" aria-controls="submenuContacto">CONTACTO <span class="flecha-menu" aria-hidden="true">▾</span></button>
+                            <ul class="submenu" id="submenuContacto">
+                                <li><a href="contacto.html">Contacto</a></li>
+                                <li><a href="registrate.html">Regístrate</a></li>
+                                <li><a href="reclamos.html">Reclamos</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-grupo">
+                            <button type="button" class="nav-desplegable" aria-expanded="false" aria-controls="submenuLegal">LEGAL <span class="flecha-menu" aria-hidden="true">▾</span></button>
+                            <ul class="submenu" id="submenuLegal">
+                                <li><a href="terminos.html">Términos y condiciones</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <button type="button" class="menu-hamburguesa" id="menuToggle" aria-label="Abrir menú de navegación" aria-expanded="false"><span></span><span></span><span></span></button>
+                </nav>
+            </header>
+        </div>
+
+        <main class="contenedor-extra">
+            <section class="cabecera-extra">
+                <h1>Nuestros <span>Clientes</span></h1>
+                <p>Empresas del sector hotelero y turístico que confían en nuestras estrategias.</p>
+            </section>
+            <section class="hoteles-carrusel-section">
+                <div class="carrusel-wrapper">
+                    <button type="button" class="carrusel-btn prev" aria-label="Anterior">&#10094;</button>
+
+                    <div class="carrusel-viewport">
+                        <div class="carrusel-track" id="carruselHoteles">
+                            <article class="hotel-slide">
+                                <img src="imagenes/cliente1.PNG" alt="Hotel Mirador Andino">
+                                <h3>Hotel Mirador Andino</h3>
+                                <p>Alojamiento turístico y experiencias de montaña.</p>
+                            </article>
+
+                            <article class="hotel-slide">
+                                <img src="imagenes/cliente2.PNG" alt="Hotel Valle Sagrado">
+                                <h3>Hotel Valle Sagrado</h3>
+                                <p>Hospitalidad y campañas digitales de temporada.</p>
+                            </article>
+
+                            <article class="hotel-slide">
+                                <img src="imagenes/cliente3.PNG" alt="Hotel Costa Azul">
+                                <h3>Hotel Costa Azul</h3>
+                                <p>Estrategia de reservas directas y redes sociales.</p>
+                            </article>
+
+                            <article class="hotel-slide">
+                                <img src="imagenes/cliente4.PNG" alt="Hotel Casona Real">
+                                <h3>Hotel Casona Real</h3>
+                                <p>Posicionamiento de marca y turismo corporativo.</p>
+                            </article>
+
+                            <article class="hotel-slide">
+                                <img src="imagenes/cliente5.PNG" alt="Hotel Laguna Verde">
+                                <h3>Hotel Laguna Verde</h3>
+                                <p>Ecoturismo y paquetes vacacionales.</p>
+                            </article>
+
+                            <article class="hotel-slide">
+                                <img src="imagenes/cliente6.PNG" alt="Hotel Sol del Sur">
+                                <h3>Hotel Sol del Sur</h3>
+                                <p>Gestión de reputación online y fidelización.</p>
+                            </article>
+                        </div>
+                    </div>
+
+                    <button type="button" class="carrusel-btn next" aria-label="Siguiente">&#10095;</button>
+                </div>
+            </section>
+            <section class="contenedor-cotizacion">
+                <h2 class="titulo-cotizacion">Indicadores de Resultados por Cliente</h2>
+                <table class="tabla-cotizacion" id="tablaClientes">
+                    <thead>
+                        <tr>
+                            <th>Empresa</th>
+                            <th>Rubro</th>
+                            <th>Plan Contratado</th>
+                            <th>Crecimiento</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Hotel Mirador Andino</td>
+                            <td>Hotelería</td>
+                            <td>Plan Empresarial</td>
+                            <td class="precio">+45%</td>
+                        </tr>
+                        <tr>
+                            <td>Agencia Rutas del Sur</td>
+                            <td>Turismo</td>
+                            <td>Plan Estándar</td>
+                            <td class="precio">+38%</td>
+                        </tr>
+                        <tr>
+                            <td>Sponta Restobar</td>
+                            <td>Gastronomía</td>
+                            <td>Plan Básico</td>
+                            <td class="precio">+29%</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="accion-cotizar">
+                    <button type="button" class="btn-dorado-extra" onclick="registrarNuevoCliente()">
+                        + Agregar Cliente / Cotización (JS)
+                    </button>
+                </div>
+
+                <aside class="cotizaciones-guardadas" id="contenedorCotizacionesGuardadas" aria-live="polite">
+                    <h3>Cotizaciones y Registros Guardados</h3>
+                    <ul id="listaCotizacionesGuardadas"></ul>
+                </aside>
+            </section>
+
+        </main>
+
+        <footer class="footer-principal">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Fosfeno Marketing — Todos los derechos reservados.</p>
+                <div class="footer-links">
+                    <a href="terminos.html">Política de privacidad</a>
+                    <a href="reclamos.html">Libro de reclamaciones</a>
+                </div>
+            </div>
+        </footer>
+        <script src="js/scriptGlobal.js" defer></script>
+        <script src="js/clientes.js" defer></script>
+    </body>
+</html>

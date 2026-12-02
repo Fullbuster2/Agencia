@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Equipo profesional de Fosfeno Marketing">
+    <title>Equipo | Fosfeno Marketing</title>
+    
+    <link rel="stylesheet" href="css/estilos.css">
+
+</head>
+
+    <body data-page="extra">
+    <div class="contenedorMenu">
+        <header>
+            <nav class="navegacion">
+                <a href="index.html"><img class="imagenMenu1" src="imagenes/Logo1.png" alt="Fosfeno"></a>
+                <ul class="listanavegar" id="menuPrincipal">
+    <li class="nav-enlace-inicio"><a href="index.html">INICIO</a></li>
+
+    <li class="nav-grupo">
+        <button type="button" class="nav-desplegable" aria-expanded="false" aria-controls="submenuAgencia">AGENCIA <span class="flecha-menu" aria-hidden="true">▾</span></button>
+        <ul class="submenu" id="submenuAgencia">
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="equipo.html">Equipo</a></li>
+            <li><a href="testimonios.html">Testimonios</a></li>
+        </ul>
+    </li>
+
+    <li class="nav-grupo">
+        <button type="button" class="nav-desplegable" aria-expanded="false" aria-controls="submenuServicios">SERVICIOS <span class="flecha-menu" aria-hidden="true">▾</span></button>
+        <ul class="submenu" id="submenuServicios">
+            <li><a href="servicio.html">Servicios</a></li>
+            <li><a href="planes.html">Planes</a></li>
+            <li><a href="portafolio.html">Portafolio</a></li>
+            <li><a href="clientes.html">Clientes</a></li>
+        </ul>
+    </li>
+
+    <li class="nav-grupo">
+        <button type="button" class="nav-desplegable" aria-expanded="false" aria-controls="submenuRecursos">RECURSOS <span class="flecha-menu" aria-hidden="true">▾</span></button>
+        <ul class="submenu" id="submenuRecursos">
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="recomendaciones.html">Tips y recomendaciones</a></li>
+        </ul>
+    </li>
+
+    <li class="nav-grupo">
+        <button type="button" class="nav-desplegable" aria-expanded="false" aria-controls="submenuContacto">CONTACTO <span class="flecha-menu" aria-hidden="true">▾</span></button>
+        <ul class="submenu" id="submenuContacto">
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="registrate.html">Regístrate</a></li>
+            <li><a href="reclamos.html">Reclamos</a></li>
+        </ul>
+    </li>
+
+    <li class="nav-grupo">
+        <button type="button" class="nav-desplegable" aria-expanded="false" aria-controls="submenuLegal">LEGAL <span class="flecha-menu" aria-hidden="true">▾</span></button>
+        <ul class="submenu" id="submenuLegal">
+            <li><a href="terminos.html">Términos y condiciones</a></li>
+        </ul>
+    </li>
+</ul>
+                <button type="button" class="menu-hamburguesa" id="menuToggle" aria-label="Abrir menú de navegación" aria-expanded="false"><span></span><span></span><span></span></button>
+            </nav>
+        </header>
+    </div>
+
+    <main class="contenedor-extra">
+        <section class="cabecera-extra">
+            <h1>Nuestro <span>Equipo</span></h1>
+            <p>Especialistas en estrategia digital, diseño UX/UI y analítica turística.</p>
+        </section>
+
+        <section class="grid-tarjetas-extra">
+            <article class="card-extra">
+                <img src="imagenes/miembro1.PNG" alt="Directora Creativa">
+                <h3>Valeria Paredes</h3>
+                <p>Directora Creativa &amp; Branding</p>
+                <button type="button" class="btn-dorado-extra" onclick="verPerfilMiembro(0)">Ver Ficha</button>
+            </article>
+            <article class="card-extra">
+                <img src="imagenes/miembro2.PNG" alt="Especialista SEO">
+                <h3>Camila Torres</h3>
+                <p>Especialista SEO &amp; Contenidos</p>
+                <button type="button" class="btn-dorado-extra" onclick="verPerfilMiembro(1)">Ver Ficha</button>
+            </article>
+            <article class="card-extra">
+                <img src="imagenes/miembro3.PNG" alt="Desarrollador Web">
+                <h3>José Roque</h3>
+                <p>Arquitecto Web &amp; Analítica</p>
+                <button type="button" class="btn-dorado-extra" onclick="verPerfilMiembro(2)">Ver Ficha</button>
+            </article>
+        </section>
+
+        <!-- Ventana Flotante (Modal Nativo sin Bootstrap) -->
+        <div id="modalPerfil" class="modal-flotante">
+            <div class="modal-contenido">
+                <span class="cerrar-modal" onclick="cerrarModalPerfil()">&times;</span>
+                <h2 id="modalTitulo">Nombre del Especialista</h2>
+                <p id="modalCargo" class="cargo-destacado"></p>
+                <p id="modalBio"></p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer-principal">
+        <div class="footer-bottom">
+            <p>&copy; 2026 Fosfeno Marketing — Todos los derechos reservados.</p>
+            <div class="footer-links">
+                <a href="terminos.html">Política de privacidad</a>
+                <a href="reclamos.html">Libro de reclamaciones</a>
+            </div>
+        </div>
+    </footer>
+    <script src="js/scriptGlobal.js" defer></script>
+    <script src="js/equipo.js" defer></script>
+</body>
+</html>

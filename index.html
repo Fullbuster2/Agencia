@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Fosfeno - Agencia de Marketing</title>
+        
+    <link rel="stylesheet" href="css/estilos.css">
+
+    </head>
+
+    <body data-page="inicio">
+
+        <div class="hero-section">
+            <div class="contenedorMenu">
+                <header>
+                    <nav class="navegacion">
+                        <a href="index.html" aria-label="Ir al inicio"><img class="imagenMenu1" src="imagenes/Logo1.png" alt="Fosfeno"></a>
+
+                        <ul class="listanavegar" id="menuPrincipal">
+    <li class="nav-enlace-inicio"><a href="index.html">INICIO</a></li>
+
+    <li class="nav-grupo">
+        <button type="button" class="nav-desplegable" aria-expanded="false" aria-controls="submenuAgencia">AGENCIA <span class="flecha-menu" aria-hidden="true">▾</span></button>
+        <ul class="submenu" id="submenuAgencia">
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="equipo.html">Equipo</a></li>
+            <li><a href="testimonios.html">Testimonios</a></li>
+        </ul>
+    </li>
+
+    <li class="nav-grupo">
+        <button type="button" class="nav-desplegable" aria-expanded="false" aria-controls="submenuServicios">SERVICIOS <span class="flecha-menu" aria-hidden="true">▾</span></button>
+        <ul class="submenu" id="submenuServicios">
+            <li><a href="servicio.html">Servicios</a></li>
+            <li><a href="planes.html">Planes</a></li>
+            <li><a href="portafolio.html">Portafolio</a></li>
+            <li><a href="clientes.html">Clientes</a></li>
+        </ul>
+    </li>
+
+    <li class="nav-grupo">
+        <button type="button" class="nav-desplegable" aria-expanded="false" aria-controls="submenuRecursos">RECURSOS <span class="flecha-menu" aria-hidden="true">▾</span></button>
+        <ul class="submenu" id="submenuRecursos">
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="recomendaciones.html">Tips y recomendaciones</a></li>
+        </ul>
+    </li>
+
+    <li class="nav-grupo">
+        <button type="button" class="nav-desplegable" aria-expanded="false" aria-controls="submenuContacto">CONTACTO <span class="flecha-menu" aria-hidden="true">▾</span></button>
+        <ul class="submenu" id="submenuContacto">
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="registrate.html">Regístrate</a></li>
+            <li><a href="reclamos.html">Reclamos</a></li>
+        </ul>
+    </li>
+
+    <li class="nav-grupo">
+        <button type="button" class="nav-desplegable" aria-expanded="false" aria-controls="submenuLegal">LEGAL <span class="flecha-menu" aria-hidden="true">▾</span></button>
+        <ul class="submenu" id="submenuLegal">
+            <li><a href="terminos.html">Términos y condiciones</a></li>
+        </ul>
+    </li>
+</ul>
+                        <button type="button" class="menu-hamburguesa" id="menuToggle" aria-label="Abrir menú de navegación" aria-expanded="false"><span></span><span></span><span></span></button>
+                    </nav>
+                </header>
+            </div>
+
+            <div class="hero-container">
+                <div class="hero-text">
+                    <h1>
+                        Agencia de <span>Marketing</span>.<br>
+                        Hotel y <span>Turismo</span>.
+                    </h1>
+                    <p>
+                        Potenciamos marcas y negocios mediante estrategias de marketing creativas y efectivas.
+                        Ayudamos a cada empresa a conectar con sus clientes y alcanzar sus objetivos.
+                    </p>
+                    <div class="hero-botones">
+                        <a href="registrate.html" class="btn-primario">Comienza tu proyecto</a>
+                        <a href="servicio.html" class="btn-secundario">Nuestro Servicio</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="seccion-crecer">
+            <div class="contenedor-crecer">
+                <div class="crecer-texto">
+                    <h2>Haz crecer tu negocio con marketing <span>digital</span> </h2>
+                    <p>
+                        Permitimos diseñar e implementar estrategias de marketing que se adaptan a tu empresa, tus servicios y tus clientes.
+                    </p>
+                    <p>
+                        Desde hoteles y agencias de turismo hasta empresas de cualquier sector, creamos soluciones que ayudan a destacar tu marca y aumentar tus oportunidades.
+                    </p>
+                    <p>
+                        Comienza hoy tu proyecto con nosotros.
+                    </p>
+                </div>
+
+                <div class="crecer-formulario">
+                    <div class="formulario-card">
+                        <h3>Comienza tu proyecto</h3>
+                        <form id="formularioContacto">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Nombre *</label>
+                                    <input type="text" id="nombre" placeholder="Tu nombre" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Apellido</label>
+                                    <input type="text" id="apellido" placeholder="Tu apellido">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Correo de trabajo *</label>
+                                <input type="email" id="correo" placeholder="tú@empresa.com" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Teléfono o WhatsApp</label>
+                                <input type="tel" id="telefono" placeholder="+51 999 999 999">
+                            </div>
+
+                            <div class="form-group">
+                                <label>Empresa</label>
+                                <input type="text" id="empresa" placeholder="Nombre de tu empresa">
+                            </div>
+
+                            <div class="form-group">
+                                <label>¿Qué servicios requieres?</label>
+                                <select id="servicios">
+                                    <option value="">Selecciona un servicio</option>
+                                    <option value="diseno-web">Diseño Web</option>
+                                    <option value="marketing-digital">Marketing Digital</option>
+                                    <option value="google-ads">Google Ads</option>
+                                    <option value="facebook-ads">Facebook Ads</option>
+                                    <option value="seo">SEO / Posicionamiento</option>
+                                    <option value="consultoria">Consultoría</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Presupuesto (USD)</label>
+                                <select id="presupuesto">
+                                    <option value="">Selecciona un rango</option>
+                                    <option value="500-1000">S/500 - S/1,000</option>
+                                    <option value="1000-5000">S/1,000 - S/5,000</option>
+                                    <option value="5000-10000">S/5,000 - S/10,000</option>
+                                    <option value="10000+">S/10,000+</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label>¿Te gustaría contarnos algo más?</label>
+                                <textarea id="mensaje" rows="4" placeholder="Cuéntanos sobre tu proyecto..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn-enviar">Solicita una cotización</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="franja-marquee" aria-label="Promoción de la agencia">
+            <marquee behavior="scroll" direction="left" scrollamount="5">FOSFENO · ESTRATEGIA DIGITAL PARA TURISMO · DISEÑO WEB · PUBLICIDAD ONLINE · CONTENIDO CREATIVO · IMPULSA TU MARCA CON NOSOTROS</marquee>
+        </section>
+
+        <section class="seccion-destacados" id="recursos">
+            <div class="contenedor-destacados">
+                <div class="destacados-principal">
+                    <div class="titulo-seccion-inicio">
+                        <p class="etiqueta-inicio">LO QUE PODEMOS HACER</p>
+                        <h2>Una estrategia digital con visión de crecimiento</h2>
+                        <p>Conectamos creatividad, contenido y análisis para ayudar a las marcas turísticas a comunicar mejor sus propuestas.</p>
+                    </div>
+                    <div class="tarjetas-destacadas">
+                        <article class="tarjeta-destacada">
+                            <div class="icono-destacado">01</div>
+                            <h3>Marketing estratégico</h3>
+                            <p>Organizamos los objetivos y mensajes para que cada acción tenga un propósito claro.</p>
+                            <a href="servicio.html">Conocer servicios →</a>
+                        </article>
+                        <article class="tarjeta-destacada">
+                            <div class="icono-destacado">02</div>
+                            <h3>Diseño y contenido</h3>
+                            <p>Proponemos piezas visuales y páginas que comunican con claridad el valor de cada marca.</p>
+                            <a href="portafolio.html">Ver portafolio →</a>
+                        </article>
+                        <article class="tarjeta-destacada">
+                            <div class="icono-destacado">03</div>
+                            <h3>Optimización digital</h3>
+                            <p>Revisamos indicadores y detectamos oportunidades para mejorar la experiencia del cliente.</p>
+                            <a href="planes.html">Comparar planes →</a>
+                        </article>
+                    </div>
+                </div>
+                <aside class="barra-lateral-inicio" aria-label="Información destacada">
+                    <p class="etiqueta-inicio">PARA EMPEZAR</p>
+                    <h2>Recursos para tu marca</h2>
+                    <p>Encuentra ideas, conoce nuestros trabajos y revisa las alternativas de servicio.</p>
+                    <ul>
+                        <li><a href="blog.html">Consejos en el blog</a></li>
+                        <li><a href="portafolio.html">Proyectos y soluciones</a></li>
+                        <li><a href="planes.html">Planes referenciales</a></li>
+                        <li><a href="recomendaciones.html">Opiniones de clientes</a></li>
+                    </ul>
+                    <a class="boton-lateral" href="contacto.html">Solicitar información</a>
+                </aside>
+            </div>
+        </section>
+
+        <section class="seccion-tabla-inicio" id="planes-inicio">
+            <div class="titulo-seccion-inicio">
+                <p class="etiqueta-inicio">SERVICIOS REFERENCIALES</p>
+                <h2>Compara nuestras soluciones</h2>
+                <p>Tabla ilustrativa para orientar la conversación inicial. El alcance y la cotización se definen según cada proyecto.</p>
+            </div>
+            <div class="tabla-inicio-contenedor">
+                <table class="tabla-inicio">
+                    <caption>Resumen de alternativas de marketing digital</caption>
+                    <thead>
+                        <tr><th scope="col">Servicio</th><th scope="col">Incluye</th><th scope="col">Ideal para</th><th scope="col">Más información</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">Marketing de contenidos</th><td>Planificación y calendario editorial</td><td>Marcas que desean comunicar con constancia</td><td><a href="servicio.html">Ver servicio</a></td></tr>
+                        <tr><th scope="row">Publicidad digital</th><td>Orientación para campañas y medición</td><td>Negocios que buscan nuevas consultas</td><td><a href="planes.html">Ver planes</a></td></tr>
+                        <tr><th scope="row">Diseño web</th><td>Estructura, contenido y experiencia de usuario</td><td>Hoteles y agencias que quieren mejorar su web</td><td><a href="portafolio.html">Ver portafolio</a></td></tr>
+                        <tr><th scope="row">Consultoría</th><td>Revisión de objetivos y oportunidades</td><td>Empresas que necesitan definir prioridades</td><td><a href="contacto.html">Consultar</a></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="seccion-blog-inicio" id="blog-inicio">
+            <div class="titulo-seccion-inicio">
+                <p class="etiqueta-inicio">BLOG FOSFENO</p>
+                <h2>Ideas útiles para el mundo turístico</h2>
+                <p>Una pequeña selección de temas para fortalecer tu presencia digital y conectar con futuros clientes.</p>
+            </div>
+            <div class="blog-inicio-grid">
+                <article class="blog-inicio-card">
+                    <img src="imagenes/serviciopagina1.png" alt="Estrategia de marketing digital para empresas turísticas">
+                    <div><p class="categoria-inicio">ESTRATEGIA DIGITAL</p><h3>Cómo empezar a mejorar la presencia online de tu negocio</h3><p>Revisa los aspectos básicos de contenido, navegación y comunicación que ayudan a presentar tu propuesta.</p><a href="blog.html#articulo-seo">Leer artículo →</a></div>
+                </article>
+                <article class="blog-inicio-card">
+                    <img src="imagenes/imagen1menu.jpg" alt="Experiencias de viaje para contenido en redes sociales">
+                    <div><p class="categoria-inicio">CONTENIDO</p><h3>Publicaciones que inspiran a descubrir nuevos destinos</h3><p>Ideas para mostrar experiencias, responder preguntas y ayudar a los viajeros a planificar.</p><a href="blog.html#articulo-redes">Leer artículo →</a></div>
+                </article>
+                <article class="blog-inicio-card">
+                    <img src="imagenes/nosotrosimg1.png" alt="Profesionales desarrollando ideas creativas">
+                    <div><p class="categoria-inicio">DISEÑO WEB</p><h3>Qué debe encontrar una persona al visitar tu página</h3><p>Información clara, imágenes pertinentes y llamados a la acción visibles hacen la diferencia.</p><a href="blog.html#articulo-web">Leer artículo →</a></div>
+                </article>
+            </div>
+            <div class="centrar-boton-inicio"><a class="boton-inicio-secundario" href="blog.html">Visitar el blog</a></div>
+        </section>
+
+        <section class="seccion-multimedia-inicio" id="multimedia-inicio">
+            <div class="titulo-seccion-inicio titulo-claro-inicio">
+                <p class="etiqueta-inicio">CONOCE FOSFENO</p>
+                <h2>Queremos que veas lo que somos capaces</h2>
+            </div>
+            <div class="multimedia-inicio-grid">
+                <div class="video-inicio-bloque">
+                    <h3>Video institucional</h3>    
+                    <video controls preload="metadata" poster="imagenes/Menuimagen1.png" aria-label="Video institucional de Fosfeno">
+                        <source src="multimedia/video-promocional.mp4" type="video/mp4">
+                        Tu navegador no puede reproducir este video.
+                    </video>
+                </div>
+                <div class="audio-inicio-bloque">
+                    <h3>Identidad sonora</h3>
+                    <p>Esta es nuestra identidad FOSENO</p>
+                    <div class="audio-decorativo" aria-hidden="true">♫</div>
+                    <audio controls preload="none" aria-label="Audio institucional de Fosfeno">
+                        <source src="multimedia/audio-identidad.mp3" type="audio/mpeg">
+                        Tu navegador no puede reproducir este audio.
+                    </audio>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer-principal">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <h3>FOSFENO</h3>
+                        <p>Somos una agencia de marketing digital especializada en empresas de turismo, hoteles y agencias de viaje.</p>
+                        <div class="ubicaciones">
+                            <p>◼ Praga, Chequia</p>
+                            <p>◼ Porto de Galinhas, Brasil</p>
+                            <p>◼ Buenos Aires, Argentina</p>
+                            <p>◼ Rosario, Argentina</p>
+                        </div>
+                    </div>
+
+                    <div class="footer-col">
+                        <h3>Secciones</h3>
+                        <ul>
+                            <li><a href="index.html">Inicio</a></li>
+                            <li><a href="nosotros.html">Nosotros</a></li>
+                            <li><a href="servicio.html">Servicios</a></li>
+                            <li><a href="contacto.html">Contacto</a></li>
+                            <li><a href="registrate.html" class="highlight">¡Comienza hoy!</a></li>
+                            <li><a href="portafolio.html">Portafolio</a></li>
+                            <li><a href="blog.html">Blog</a></li>
+                            <li><a href="planes.html">Planes</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h3>Servicios</h3>
+                        <ul>
+                            <li><a href="servicio.html">Publicidad online hoteles</a></li>
+                            <li><a href="servicio.html">Ads PPC agencias de viaje</a></li>
+                            <li><a href="servicio.html">Diseño web para hoteles</a></li>
+                            <li><a href="servicio.html">Web para agencias de viaje</a></li>
+                            <li><a href="servicio.html">Marketing hoteleros</a></li>
+                            <li><a href="servicio.html">SEO local hoteleros</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h3>Noticias</h3>
+                        <ul class="noticias-lista">
+                            <li><a href="blog.html">¿Cuál es el país más importante para el turismo español?</a></li>
+                            <li><a href="blog.html#articulo-anuncios">¿Cuánto cuesta hacer una campaña de Google Ads para Turismo?</a></li>
+                            <li><a href="blog.html#articulo-redes">Hotel o Agencia de turismo: La importancia de contar con presencia en las redes sociales</a></li>
+                            <li><a href="blog.html">Las 7 temáticas principales para crear un Blog de Turismo</a></li>
+                            <li><a href="blog.html">Cómo crear un Blog de Turismo que venda</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>Marketing para Turismo</p>
+                    <div class="footer-links">
+                        <a href="terminos.html#privacidad">Política de privacidad</a>
+                        <a href="terminos.html#cookies">Política de cookies</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    <script src="js/scriptGlobal.js" defer></script>
+    <script src="js/script.js" defer></script>
+</body>
+</html>
